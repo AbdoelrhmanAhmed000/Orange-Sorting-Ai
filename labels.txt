@@ -1,0 +1,5 @@
+0 fresh_orange
+1 green_orange
+2 blackspotted_orange
+3 cankered_orange
+4 rotten_orange
